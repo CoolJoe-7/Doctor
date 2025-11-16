@@ -1,0 +1,60 @@
+/* Header layout */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* logo left, nav right */
+  padding: 0.6rem 1rem;
+  background: #ffffff; /* change if needed */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+/* Logo / brand */
+header > div {
+  font-weight: 700;
+  font-size: 1.125rem;
+  letter-spacing: 0.5px;
+}
+
+/* Remove default list styling and force horizontal layout */
+header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.25rem;          /* space between links */
+  align-items: center;
+}
+
+/* Anchor styles */
+header nav a {
+  text-decoration: none;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  padding: 0.35rem 0.25rem;
+  border-radius: 4px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  color: #222;
+}
+
+/* Hover / focus */
+header nav a:hover,
+header nav a:focus {
+  background: rgba(0,0,0,0.06);
+  outline: none;
+}
+
+/* Responsive: collapse nav into stacked column on small screens */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+
+  header nav ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+}
